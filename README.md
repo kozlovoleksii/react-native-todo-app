@@ -1,50 +1,37 @@
-# Welcome to your Expo app 👋
+## 📝 Todo App — React Native + Expo
+- A simple and clean mobile Todo application built with React Native and Expo.  
+- You can create tasks, set priorities, mark them as completed, swipe to delete, and remove all completed tasks with a single tap.  
+T- he app includes modern UI elements and smooth interactions for a pleasant user experience.
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-## Get started
+## ✨ Features
+- Add new tasks with priority (High / Medium / Low)
+- Mark tasks as completed
+- Swipe left to delete a single task
+- Clear all completed tasks with one button
+- Beautiful empty-state screen when no tasks are added
+- Clean and mobile-friendly UI
+- Navigation between screens (Stack Navigation)
+- Global state management using Context API
 
-1. Install dependencies
+## 🛠 Tech Stack
+- React Native
+- Expo
+- React Navigation
+- Expo Checkbox
+- React Native Gesture Handler (Swipeable)
+- Context API
 
-   ```bash
-   npm install
-   ```
 
-2. Start the app
+## 📸 Preview
+<img src="assets/images/preview.png" alt="Todo app preview" />
 
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## 🚀 Getting Started
+Clone the repo and run locally:
 
 ```bash
-npm run reset-project
-```
+git clone https://github.com/kozlovoleksii/react-native-todo-app.git
+cd react-native-todo-app
+npm install
+npx expo start
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
